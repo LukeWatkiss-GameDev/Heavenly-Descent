@@ -1,0 +1,87 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2c2a705458a2c25419a53fe1cef6451e, type: 3}
+  m_Name: Shop
+  m_EditorClassIdentifier: 
+  shopItems:
+  - itemID: Blue
+    itemType: 0
+    cost: 100
+    itemName: Blue colour
+    itemImage: {fileID: 21300000, guid: 90ba4c2cd638b524d86db55f878c07e8, type: 3}
+    colour: {r: 0, g: 0, b: 0.8867924, a: 0}
+    mesh: {fileID: 0}
+    material: {fileID: 0}
+  - itemID: Green
+    itemType: 0
+    cost: 200
+    itemName: Green Colour
+    itemImage: {fileID: 21300000, guid: f19b554c35e90d24d9d1a4839cbb5b76, type: 3}
+    colour: {r: 0.017573226, g: 0.8962264, b: 0, a: 0}
+    mesh: {fileID: 0}
+    material: {fileID: 0}
+  - itemID: Red
+    itemType: 0
+    cost: 300
+    itemName: Red Colour
+    itemImage: {fileID: 21300000, guid: f868251651eaf0a4d8f1e2d856c50c6d, type: 3}
+    colour: {r: 0.93333334, g: 0, b: 0.06666667, a: 0}
+    mesh: {fileID: 0}
+    material: {fileID: 0}
+  - itemID: Cyan
+    itemType: 0
+    cost: 400
+    itemName: Cyan Colour
+    itemImage: {fileID: 21300000, guid: ac6ed57e42b490840be88239229bbb7a, type: 3}
+    colour: {r: 0, g: 0.78431374, b: 0.9254902, a: 0}
+    mesh: {fileID: 0}
+    material: {fileID: 0}
+  - itemID: Gold
+    itemType: 0
+    cost: 1000
+    itemName: Gold Colour
+    itemImage: {fileID: 21300000, guid: a55e087a68891124c962870471c14b5b, type: 3}
+    colour: {r: 0.8773585, g: 0.59274554, b: 0, a: 0}
+    mesh: {fileID: 0}
+    material: {fileID: 0}
+  - itemID: Male Character
+    itemType: 1
+    cost: 0
+    itemName: Male Character
+    itemImage: {fileID: 21300000, guid: 6ea40172e22d10f4a930dd5f92061292, type: 3}
+    colour: {r: 1, g: 1, b: 1, a: 0}
+    mesh: {fileID: 4300008, guid: b5f71c859f9f9bf41badda8a4650082c, type: 3}
+    material: {fileID: 2100000, guid: 41680dad0f0243748b4e228f49a2e3c4, type: 2}
+  - itemID: Female Character
+    itemType: 1
+    cost: 0
+    itemName: Female Character
+    itemImage: {fileID: 21300000, guid: 37e2702cc0b5e3944b9b3b12087204e9, type: 3}
+    colour: {r: 1, g: 1, b: 1, a: 0}
+    mesh: {fileID: 4300010, guid: b5f71c859f9f9bf41badda8a4650082c, type: 3}
+    material: {fileID: 2100000, guid: 41680dad0f0243748b4e228f49a2e3c4, type: 2}
+  - itemID: Pirate Captain Character
+    itemType: 1
+    cost: 250
+    itemName: Pirate Captain Character
+    itemImage: {fileID: 21300000, guid: 9474ed18a3fd3e442a05475ecf12349d, type: 3}
+    colour: {r: 1, g: 1, b: 1, a: 0}
+    mesh: {fileID: 4300022, guid: 409520c9226982345a49c9803624f208, type: 3}
+    material: {fileID: 2100000, guid: f81a978cf85038f41a62cf0aad8c2981, type: 2}
+  - itemID: Pirate Skeleton Character
+    itemType: 1
+    cost: 500
+    itemName: Pirate Skeleton Character
+    itemImage: {fileID: 21300000, guid: 40ea16e5cbbe32243acc95f5191cb829, type: 3}
+    colour: {r: 1, g: 1, b: 1, a: 0}
+    mesh: {fileID: 4300014, guid: 409520c9226982345a49c9803624f208, type: 3}
+    material: {fileID: 2100000, guid: f81a978cf85038f41a62cf0aad8c2981, type: 2}

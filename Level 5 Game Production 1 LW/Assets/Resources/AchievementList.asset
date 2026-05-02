@@ -1,0 +1,51 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dd90b936b14e783418d76d1d190b767e, type: 3}
+  m_Name: AchievementList
+  m_EditorClassIdentifier: 
+  achievements:
+  - achievementID: 100 breaks
+    title: Your getting the hang of this
+    description: Break 100 total bones
+    achievementImage: {fileID: 21300000, guid: db59448f4440cc74caae434365bd6a0b, type: 3}
+  - achievementID: F
+    title: F to pay respects
+    description: Press "F" to pay respects
+    achievementImage: {fileID: 21300000, guid: db59448f4440cc74caae434365bd6a0b, type: 3}
+  - achievementID: Wrong way
+    title: That's got to hurt
+    description: Attempt to throw yourself past the boot
+    achievementImage: {fileID: 21300000, guid: db59448f4440cc74caae434365bd6a0b, type: 3}
+  - achievementID: perchance?
+    title: 1000M
+    description: Travel a total distance of 1000 metres
+    achievementImage: {fileID: 21300000, guid: db59448f4440cc74caae434365bd6a0b, type: 3}
+  - achievementID: Max throw strenght
+    title: Super strong
+    description: Reach the max throw strength
+    achievementImage: {fileID: 21300000, guid: db59448f4440cc74caae434365bd6a0b, type: 3}
+  - achievementID: Max break multiplier
+    title: Max bone multiplier
+    description: Reach the max break multiplier
+    achievementImage: {fileID: 21300000, guid: db59448f4440cc74caae434365bd6a0b, type: 3}
+  - achievementID: Min bone Strength
+    title: Weak bones
+    description: Reach the min bone strenght
+    achievementImage: {fileID: 21300000, guid: db59448f4440cc74caae434365bd6a0b, type: 3}
+  - achievementID: 206 breaks
+    title: Anatomically correct
+    description: Break 206 bones in a single run
+    achievementImage: {fileID: 21300000, guid: db59448f4440cc74caae434365bd6a0b, type: 3}
+  - achievementID: '> 206 breaks'
+    title: Is that possible?
+    description: Break over 206 bones in a single run
+    achievementImage: {fileID: 21300000, guid: db59448f4440cc74caae434365bd6a0b, type: 3}
