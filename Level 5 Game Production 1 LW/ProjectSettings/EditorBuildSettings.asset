@@ -6,9 +6,9 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
-    path: Assets/Bone break prototype/Scene/Main Menu.unity
+    path: Assets/Game/Scene/Main Menu.unity
     guid: 37c3ffd359c5a5d4abf874a9f372131e
   - enabled: 1
-    path: Assets/Bone break prototype/Scene/bone break prototype level.unity
+    path: Assets/Game/Scene/bone break prototype level.unity
     guid: e96ec0bc5c715be498cd2ec6edfa0d17
   m_configObjects: {}
